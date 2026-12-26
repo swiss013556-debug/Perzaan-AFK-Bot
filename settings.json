@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Afk Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "Riv9rs_Bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "rivsempire.playserver.pro",
+    "port": 48562,
     "version": "1.21.1"
   },
   "position": {
@@ -30,9 +30,9 @@
       "repeat": true,
       "repeat-delay": 500,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "iim here keeping the server alive",
+        "FOLLOW RIV9RS!!",
+        "Hello!"
       ]
     },
     "chat-log": true,
