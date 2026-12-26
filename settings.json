@@ -2,13 +2,13 @@
   "name": "Afk Bot",
   "bot-account": {
     "username": "Riv9rs_Bot",
-    "password": "",
+    "password": "davai",
     "type": "offline"
   },
   "server": {
     "ip": "rivsempire.playserver.pro",
     "port": 48562,
-    "version": "1.21.1"
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
